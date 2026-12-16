@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moses Richard | Portfolio</title>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Trebuchet MS",Verdana,sans-serif;background:#f1f5f0;color:#1d2a22;display:flex;min-height:100vh}
+aside{width:230px;background:#14532d;color:#fff;padding:1.5rem 1rem;text-align:center;flex-shrink:0}
+.pic{width:92px;height:92px;border-radius:22px;background:#eab308;color:#14532d;margin:0 auto .8rem;display:flex;align-items:center;justify-content:center;font-size:2.2rem;font-weight:bold}
+aside h1{font-size:1.1rem}
+aside small{color:#bbf7d0}
+.menu{list-style:none;margin-top:1.5rem}
+.menu a{display:block;color:#dcfce7;text-decoration:none;padding:.6rem;border-radius:20px;margin-bottom:.3rem;font-size:.9rem}
+.menu a:hover,.menu a.active{background:#eab308;color:#14532d;font-weight:bold}
+main{flex:1;padding:1.5rem}
+.view{display:none}
+.view.show{display:block}
+.card{background:#fff;border-radius:14px;padding:1.2rem;margin-bottom:1rem;border:1px solid #d7e3d6}
+.card h2{color:#14532d;font-size:1.1rem;margin-bottom:.6rem;border-bottom:3px solid #eab308;display:inline-block}
+.btn{background:#14532d;color:#fff;border:0;padding:.55rem 1.3rem;border-radius:20px;cursor:pointer;font-size:.95rem}
+.btn:hover{background:#0d3a1f}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.tag{display:inline-block;background:#fef3c7;color:#713f12;border-radius:14px;padding:.15rem .7rem;margin:.2rem .2rem .2rem 0;font-size:.85rem}
+.tag.g{background:#dcfce7;color:#14532d}
+.steps{border-left:3px solid #eab308;margin:.6rem 0 0 .4rem;padding-left:1rem}
+.steps div{margin-bottom:.8rem}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.tile{background:#fff;border-radius:14px;padding:.9rem;border:1px solid #d7e3d6;border-top:5px solid #eab308}
+.tile span{display:block;font-size:.75rem;color:#667;text-transform:uppercase}
+.tile b{font-size:1rem;display:block;min-height:1.3rem}
+@media(max-width:700px){body{flex-direction:column}aside{width:100%}.menu{display:flex;gap:.3rem;flex-wrap:wrap;justify-content:center}.grid2,.tiles{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<aside>
+  <div class="pic">MR</div>
+  <h1>Moses Richard</h1>
+  <small>Gaming &amp; Animation</small>
+  <ul class="menu">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#resume">Resume</a></li>
+    <li><a href="#biodata">Bio-data</a></li>
+  </ul>
+</aside>
+
+<main>
+  <!-- HOME -->
+  <div id="home" class="view show">
+    <div class="card">
+      <h2>Hello!</h2>
+      <p style="margin:.6rem 0">I am Moses Richard, a diploma graduate in Gaming and Animation. I enjoy level design, animation and VFX.</p>
+      <button class="btn" id="aboutBtn">More about me</button>
+      <p id="aboutText" style="display:none;margin-top:.8rem">I work with Unreal Engine 5, Maya and Blender, and I like turning ideas into playable worlds.</p>
+    </div>
+  </div>
+
+  <!-- RESUME -->
+  <div id="resume" class="view">
+    <div class="card"><h2>Moses Richard</h2>
+      <p>Gaming &amp; Animation Diploma Graduate<br>9900615777 &middot; <a href="mailto:mosesrichardmoses67@gmail.com">mosesrichardmoses67@gmail.com</a></p></div>
+    <div class="card"><h2>Education</h2>
+      <div class="steps">
+        <div><b>Diploma in Engineering (Gaming and Animation)</b><br>Government Polytechnic, Immadihalli &middot; Dept. of Technical Education, Karnataka<br>2025 &ndash; 8.7 CGPA</div>
+        <div><b>SSLC (English Medium)</b><br>Endeavour International School<br>2022 &ndash; 78.88%</div>
+      </div></div>
+    <div class="grid2">
+      <div class="card"><h2>Technical Skills</h2><div style="margin-top:.5rem">
+        <span class="tag">Level Design</span><span class="tag">Animation</span><span class="tag">Basic AI Behaviour</span><span class="tag">VFX</span>
+        <span class="tag">Photo Editing</span><span class="tag">Texturing in Maya</span><span class="tag">MS Word</span><span class="tag">MS Excel</span><span class="tag">PowerPoint</span></div></div>
+      <div class="card"><h2>Software</h2><div style="margin-top:.5rem">
+        <span class="tag g">Unreal Engine 5</span><span class="tag g">Autodesk Maya</span><span class="tag g">Photoshop</span><span class="tag g">Illustrator</span><span class="tag g">Blender</span></div></div>
+    </div>
+    <div class="grid2">
+      <div class="card"><h2>Languages</h2><p style="margin-top:.5rem">Kannada, English, Hindi, Telugu, Tamil and a little Malayalam</p></div>
+      <div class="card"><h2>Other</h2><p style="margin-top:.5rem">Experience: Fresher<br>Extra-curricular: Sports</p></div>
+    </div>
+  </div>
+
+  <!-- BIO-DATA -->
+  <div id="biodata" class="view">
+    <div class="tiles">
+      <div class="tile"><span>Name</span><b>Moses Richard</b></div>
+      <div class="tile"><span>Father's Name</span><b></b></div>
+      <div class="tile"><span>Date of Birth</span><b>04 March 2006</b></div>
+      <div class="tile"><span>Gender</span><b>Male</b></div>
+      <div class="tile"><span>Nationality</span><b>Indian</b></div>
+      <div class="tile"><span>Address</span><b>Sulikunte Colony (Sarjapur), Bangalore - 562125</b></div>
+      <div class="tile"><span>Languages</span><b>Kannada, English, Hindi, Telugu, Tamil</b></div>
+      <div class="tile"><span>Phone</span><b>9900615777</b></div>
+      <div class="tile"><span>Email</span><b>mosesrichardmoses67@gmail.com</b></div>
+      <div class="tile"><span>Hobbies</span><b>Sports</b></div>
+    </div>
+  </div>
+</main>
+
+<script>
+$(function () {
+  // Show the section that matches the URL hash
+  function openView() {
+    var id = location.hash.replace('#', '') || 'home';
+    if (!$('#' + id).hasClass('view')) id = 'home';
+    $('.view').removeClass('show'); $('#' + id).addClass('show');
+    $('.menu a').removeClass('active').filter('[href="#' + id + '"]').addClass('active');
+  }
+  $(window).on('hashchange', openView); openView();
+
+  // Home page: reveal extra text
+  $('#aboutBtn').click(function () { $('#aboutText').slideToggle(); });
+});
+</script>
+</body>
+</html>
